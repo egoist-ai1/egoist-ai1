@@ -1,17 +1,20 @@
-<h1 align="center">Egoist Ai One</h1>
+![Egoist](assets/egoist.jpg)
 
-<p align="center">
-  Independent maker of AI-first Windows tools.<br>
-  <strong>Vibe → code → verified release.</strong>
-</p>
+## Приложения для Windows
 
-<p align="center">
-  <a href="https://github.com/egoist-ai1/egoist-account-manager"><strong>Egoist Account Manager</strong></a>
-  · профили Codex, безопасное переключение и контроль лимитов
-</p>
+Делаю утилиты, чтобы реже отвлекаться от работы. Например, можно надиктовать ответ прямо в чате или проверить заряд наушников, не открывая настройки.
 
-<p align="center">
-  <a href="https://boosty.to/eg01stgames" title="Поддержать Egoist Ai One на Boosty">
-    <img src="assets/boosty-support-banner.svg" alt="Поддержать автора Egoist Ai One на Boosty" width="760">
-  </a>
-</p>
+### Работа с текстом
+
+- **[Слог](https://github.com/egoist-ai1/Slog)** распознаёт речь на компьютере и вставляет текст в активное окно. [Выпуски](https://github.com/egoist-ai1/Slog/releases)
+- **[Egoist Switcher](https://github.com/egoist-ai1/egoist-switcher)** исправляет слова, набранные в другой раскладке. [Выпуски](https://github.com/egoist-ai1/egoist-switcher/releases)
+- **[Egoist Translator](https://github.com/egoist-ai1/EgoistTranslator)** переводит выделенный текст и надписи на экране между русским и английским. [Тестовая сборка](https://github.com/egoist-ai1/EgoistTranslator/releases)
+
+### Профили и устройства
+
+- **[Квессер](https://github.com/egoist-ai1/egoist-account-manager)** показывает остатки квот и переключает профили Codex и Antigravity. [Выпуски](https://github.com/egoist-ai1/egoist-account-manager/releases)
+- **[Egoist Battery](https://github.com/egoist-ai1/egoist-battery)** показывает заряд беспроводных устройств на панели задач. [Выпуски](https://github.com/egoist-ai1/egoist-battery/releases)
+- **[Egoist Display](https://github.com/egoist-ai1/egoist-display)** меняет яркость и цветовую температуру внешних мониторов по расписанию.
+
+[Все проекты](https://github.com/egoist-ai1?tab=repositories) · [Поддержать на Boosty](https://boosty.to/eg01stgames)
+
